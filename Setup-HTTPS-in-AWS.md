@@ -56,6 +56,5 @@ If all went well, you should now have a *more* secure static website deployed to
 
 ### REFERENCES
 
-- [Setting Up a GoDaddy Domain Name With Amazon Web Services](http://www.mycowsworld.com/blog/2013/07/29/setting-up-a-godaddy-domain-name-with-amazon-web-services/)
 - [Host a Static Site on AWS, using S3 and CloudFront](https://www.davidbaumgold.com/tutorials/host-static-site-aws-s3-cloudfront/)
 - [Enable HTTPS with AWS Certificate Manager, CloudFront, and S3](https://blog.webinista.com/2016/02/enable-https-cloudfront-certificate-manager-s3/index.html)
