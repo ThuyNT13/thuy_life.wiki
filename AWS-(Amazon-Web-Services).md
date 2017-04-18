@@ -56,3 +56,8 @@ Login to your GoDaddy account and follow these steps to enter in the **NS record
 Follow [Step 5: Route DNS Traffic for Your Domain to Your Website Bucke](http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/getting-started.html#getting-started-create-alias) and create a **resource record set** for both your *root domain* as well as your *subdomain*. Note that when you are creating the record set for the *subdomain*, enter `www` (no dot) into the **Name** field.
 
 You should now be able to enter both *root* and *subdomain* into web browsers and see your site. Celebrate!
+
+### REFERENCES
+
+- [Setting Up a GoDaddy Domain Name With Amazon Web Services](http://www.mycowsworld.com/blog/2013/07/29/setting-up-a-godaddy-domain-name-with-amazon-web-services/)
+- [Host a Static Site on AWS, using S3 and CloudFront](https://www.davidbaumgold.com/tutorials/host-static-site-aws-s3-cloudfront/)
