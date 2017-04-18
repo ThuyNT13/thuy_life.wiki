@@ -1,0 +1,3 @@
+- [Home](https://github.com/ThuyNT13/thuy_life/wiki)
+- [Styling](https://github.com/ThuyNT13/thuy_life/wiki/Styling)
+- [AWS](https://github.com/ThuyNT13/thuy_life/wiki/AWS-(Amazon-Web-Services))
