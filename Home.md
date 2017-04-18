@@ -1,3 +1,3 @@
-To test out deploying to **AWS** but also just putting together the skeleton of a basic website.
+To test out deploying to **AWS** but also just putting together the skeleton of a basic website. For now, it's a basic static site with just HTML, CSS and JavaScript.
 
-Will eventually add back-end functionality with Rails and [deploy to AWS OpsWorks](https://aws.amazon.com/blogs/developer/deploying-ruby-on-rails-applications-to-aws-opsworks/), and then sync with [Travis CI](https://travis-ci.org/). For now, here are the steps for creating a basic static site with just HTML, CSS and JavaScript.
+Will eventually add back-end functionality with Rails and [deploy to AWS OpsWorks](https://aws.amazon.com/blogs/developer/deploying-ruby-on-rails-applications-to-aws-opsworks/), and then sync with [Travis CI](https://travis-ci.org/). 
