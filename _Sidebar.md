@@ -1,4 +1,5 @@
 - [Home](https://github.com/ThuyNT13/thuy_life/wiki)
 - [Styling](https://github.com/ThuyNT13/thuy_life/wiki/Styling)
+- [Travis CI - Continuous Integration](https://github.com/ThuyNT13/thuy_life/wiki/Travis-CI-for-Continuous-Integration)
 - [AWS](https://github.com/ThuyNT13/thuy_life/wiki/AWS-(Amazon-Web-Services))
-- [Setup HTTPS in AWS](https://github.com/ThuyNT13/thuy_life/wiki/Setup-HTTPS-in-AWS)
+  - [Setup HTTPS in AWS](https://github.com/ThuyNT13/thuy_life/wiki/Setup-HTTPS-in-AWS)
