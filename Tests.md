@@ -1,4 +1,4 @@
-There will be tests. At the least unit tests and hopefully integration tests, too. 
+There will be tests. At the least, unit tests and integration tests. 
 
 As it will be Rails, most likely utilize MiniTest
 
