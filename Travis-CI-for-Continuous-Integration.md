@@ -4,7 +4,7 @@ What I learned today about Travis:
 - **language** defaults to `Ruby`, otherwise, you can set it to `minimal` if it's a basic static site
 - set **install** to `true` if there are no dependencies
 - set **script** to `true` if there are no tests being run
-- no need to include actual access keys. just refer to environment variables setup in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`
+- no need to include actual access keys, just refer to environment variables that you setup in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`
 - run this code in terminal to check on validity of file before pushing up: `travis lint .travis.yml`
 - ask Travis CI support as they really do want to help you and this greatly reduced my banging my head against the wall routine
 
