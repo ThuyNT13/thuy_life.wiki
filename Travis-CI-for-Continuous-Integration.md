@@ -1,17 +1,17 @@
-What I learned today about Travis:
+What I learned about Travis:
 
 - **language** needs to be set otherwise, the build fails
-- **language** defaults to `Ruby`, otherwise, you can set it to `minimal` if it's a basic static site
+- **language** should be set to `minimal`, otherwise defaulting to Ruby, as it tries to look for Ruby gems and returns an error.
 - set **install** to `true` if there are no dependencies
 - set **script** to `true` if there are no tests being run
-- no need to include actual access keys, just refer to environment variables that you setup in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`
+- no need to include actual access keys, just refer to environment variables that you setup in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`, this is very important if you have a public repo on GitHub, because including your access keys exposes it to the world.
 - run this code in terminal to check on validity of file before pushing up: `travis lint .travis.yml`
 - ask Travis CI support as they really do want to help you and greatly reduce your banging head against the wall routine
 
 The following setup should be good enough for the present static website. As soon as Rails and tests are added, it will need to be changed. 
 
 ```yml
-language: ruby
+language: minimal
 
 deploy:
   provider: s3
