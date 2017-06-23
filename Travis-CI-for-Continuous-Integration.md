@@ -46,3 +46,7 @@ rvm:
 # run something other than `rake`
 script: rspec spec
 ```
+
+## References
+
+- [Getting a Ruby Project Up and Running with Travis](http://mikeebert.tumblr.com/post/22694677033/getting-a-ruby-project-up-and-running-with-travis)
