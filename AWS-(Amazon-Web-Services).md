@@ -18,6 +18,9 @@ Sign-out of your *root account* and sign into your newly created *IAM user accou
 
 For added security, setup [**Multi-Factor Authentication**](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html). At the minimum set it up for the *root account* if not also the admin *IAM user*.
 
+Note about setting up a virtual MFA device: 
+> We recommend that when you configure a virtual MFA device to use with AWS that you save a copy of the QR code or the secret key in a secure place. That way, if you lose the phone or have to reinstall the MFA software application for any reason, you can reconfigure the app to use the same virtual MFA. This avoids the need to create a new virtual MFA in AWS for the user or root account.
+
 ### Create Amazon S3 Buckets
 
 [Amazon Simple Storage Service (S3)](https://aws.amazon.com/documentation/s3/) buckets are where you will store the content for uploading website.
