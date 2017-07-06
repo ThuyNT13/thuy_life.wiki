@@ -5,7 +5,7 @@ It's important to pay attention to where your private/secret data is going and t
 
 If you're using AWS to deploy your projects, an extra measure of safety is to follow their [best practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html), reducing access and exposure.
 
-If you're interested in how that's done, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
+If you're interested in how crawling bots work, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
 
 ---
 
