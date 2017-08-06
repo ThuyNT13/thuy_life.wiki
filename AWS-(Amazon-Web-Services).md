@@ -64,3 +64,4 @@ You should now be able to enter both *root* and *subdomain* into web browsers an
 
 - [Setting Up a GoDaddy Domain Name With Amazon Web Services](http://www.mycowsworld.com/blog/2013/07/29/setting-up-a-godaddy-domain-name-with-amazon-web-services/)
 - [Host a Static Site on AWS, using S3 and CloudFront](https://www.davidbaumgold.com/tutorials/host-static-site-aws-s3-cloudfront/)
+- [How to host a website on S3 without getting lost in the sea](https://medium.com/@kyle.galbraith/how-to-host-a-website-on-s3-without-getting-lost-in-the-sea-e2b82aa6cd38?__s=dn3asbarn7gigtddrwzj)
