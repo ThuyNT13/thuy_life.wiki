@@ -31,6 +31,11 @@ Updated to the following in anticipation of writing tests and added Ruby.
 ```yml
 language: ruby
 
+cache: bundler
+
+rvm:
+  - 2.2.5
+
 deploy:
   provider: s3
   access_key_id: $AWS_ACCESS_KEY_ID
@@ -40,11 +45,14 @@ deploy:
   on:
     repo: ThuyNT13/thuy_life
 
-rvm:
-  - 2.2.2 
+install:
+  - gem install bundler --version '1.15.3'
+  - bundle install
 
-# run something other than `rake`
-script: rspec spec
+dist: precise
+
+script:
+  - bundle exec rake db:test:prepare
 ```
 
 ## References
