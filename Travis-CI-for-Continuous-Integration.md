@@ -62,6 +62,7 @@ language: node_js
 
 node_js:
   - "stable"
+...
 ```
 
 ## References
