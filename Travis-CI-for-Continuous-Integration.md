@@ -55,15 +55,14 @@ script:
   - bundle exec rake db:test:prepare
 ```
 
-Adding JavaScript (node.js) is relatively so much easier than Ruby. Build immediately passed...which makes me a tiny bit wary...
+Adding JavaScript (node.js) is relatively so much easier than Ruby. Ruby had multiple dependency issues and had to run myriad installations. Build immediately passed with `node_js`...which makes me a tiny bit wary...
 
 ```yml
 language: node_js
 
 node_js:
   - "stable"
-
-``
+```
 
 ## References
 
