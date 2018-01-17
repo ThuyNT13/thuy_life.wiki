@@ -60,7 +60,7 @@ Follow [Step 5: Route DNS Traffic for Your Domain to Your Website Bucke](http://
 
 You should now be able to enter both *root* and *subdomain* into web browsers and see your site. Celebrate!
 
-Proceed on to next step [Setup HTTPS in AWS](https://github.com/ThuyNT13/thuy_life/wiki/Setup-HTTPS-in-AWS) to secure your connection. And if you're not quite swayed to use HTTPS, Google gives a higher ranking for HTTPS over HTTP sites, so better for SEO: [Google Starts Giving A Ranking Boost To Secure HTTPS/SSL Sites](https://searchengineland.com/google-starts-giving-ranking-boost-secure-httpsssl-sites-199446). And HTTPS is faster than HTTP: [HTTP vs HTTPS Test](http://www.httpvshttps.com).
+Proceed on to next step [Setup HTTPS in AWS](https://github.com/ThuyNT13/thuy_life/wiki/Setup-HTTPS-in-AWS) to secure your connection. And if you're not quite swayed to use HTTPS, Google gives a higher ranking for HTTPS over HTTP sites, so better for SEO: [HTTPS as a Ranking Signal](https://security.googleblog.com/2014/08/https-as-ranking-signal_6.html). And HTTPS is faster than HTTP: [HTTP vs HTTPS Test](http://www.httpvshttps.com).
 
 ### REFERENCES
 
