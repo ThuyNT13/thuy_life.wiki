@@ -32,6 +32,10 @@ I've tried to be very careful about trying not to push up API keys to GitHub and
 
 If you're interested in how crawling bots work, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
 
+---
+
+**Update**: there is a security vulnerability with Environment Variables being kept in **Travis CI Repository Settings**: [Travis CI doesn't keep your environment variable secure](https://andrewwegner.com/travisci-insecure-environment-variables.html) with GitHub Issue [here](https://github.com/travis-ci/travis-ci/issues/9430).
+
 ## References
 - [S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
 - [AWS User Guide - Best practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
