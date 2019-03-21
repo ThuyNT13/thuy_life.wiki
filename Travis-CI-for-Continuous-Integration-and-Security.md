@@ -34,7 +34,7 @@ If you're interested in how crawling bots work, here's a GitHub repo that can be
 
 ---
 
-**Update**: there is a security vulnerability with Environment Variables being kept in **Travis CI Repository Settings**: [Travis CI doesn't keep your environment variable secure](https://andrewwegner.com/travisci-insecure-environment-variables.html) with GitHub Issue [here](https://github.com/travis-ci/travis-ci/issues/9430). Doesn't appear to affect me as I won't be transferring over my account to anybody, but still good to know the vulnerability and will keep an eye out to see if there are any updates on further exploits.
+**Update**: there is a security vulnerability with Environment Variables being kept in Travis CI Repository Setting, [Travis CI doesn't keep your environment variable secure](https://andrewwegner.com/travisci-insecure-environment-variables.html), with GitHub Issue [here](https://github.com/travis-ci/travis-ci/issues/9430). Doesn't appear to affect me as I won't be transferring over my account to anybody, but still good to know the vulnerability and will keep an eye out to see if there are any updates on further exploits.
 
 ## References
 - [S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
