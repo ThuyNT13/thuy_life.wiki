@@ -1,5 +1,4 @@
 [Home](https://github.com/ThuyNT13/thuy_life/wiki)
-- [Securing Secret API Keys](https://github.com/ThuyNT13/thuy_life/wiki/Securing-Secret-API-keys)
 - [Styling](https://github.com/ThuyNT13/thuy_life/wiki/Styling)
 - [Travis CI - Continuous Integration](https://github.com/ThuyNT13/thuy_life/wiki/Travis-CI-for-Continuous-Integration)
 - [AWS](https://github.com/ThuyNT13/thuy_life/wiki/AWS-(Amazon-Web-Services))
