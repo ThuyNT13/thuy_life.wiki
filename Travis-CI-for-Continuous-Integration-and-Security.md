@@ -28,13 +28,13 @@ install: true
 script: true
 ```
 
-I've tried to be very careful about trying not to push up API keys to GitHub and it's still a learning process in trying to find the best solution for hiding secret keys and still have your code work. So in the attempt to protect my keys, I used **Environment Variables** to store and access the keys. In this case, it's stored securely (I hope) in my Repository Settings in Travis CI so that I can avoid this [here](http://vertis.io/2013/12/16/unauthorised-litecoin-mining.html) and [this](https://www.theregister.co.uk/2015/01/06/dev_blunder_shows_github_crawling_with_keyslurping_bots/). Apparently, there are some [major corporations that still don't know better](https://qz.com/674520/companies-are-sharing-their-secret-access-codes-on-github-and-they-may-not-even-know-it/).
+I've tried to be very careful about pushing up API keys to GitHub and it's still a learning process in trying to find the best solution for hiding secret keys and still have your code work. So in the attempt to protect my keys, I used **Environment Variables** to store and access the keys. In this case, it's stored securely (I hope) in my Repository Settings in Travis CI so that I can avoid this [here](http://vertis.io/2013/12/16/unauthorised-litecoin-mining.html) and [this](https://www.theregister.co.uk/2015/01/06/dev_blunder_shows_github_crawling_with_keyslurping_bots/). Apparently, there are some [major corporations that still don't know better](https://qz.com/674520/companies-are-sharing-their-secret-access-codes-on-github-and-they-may-not-even-know-it/).
 
 If you're interested in how crawling bots work, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
 
 ---
 
-**Update**: there is a security vulnerability with Environment Variables being kept in **Travis CI Repository Settings**: [Travis CI doesn't keep your environment variable secure](https://andrewwegner.com/travisci-insecure-environment-variables.html) with GitHub Issue [here](https://github.com/travis-ci/travis-ci/issues/9430).
+**Update**: there is a security vulnerability with Environment Variables being kept in **Travis CI Repository Settings**: [Travis CI doesn't keep your environment variable secure](https://andrewwegner.com/travisci-insecure-environment-variables.html) with GitHub Issue [here](https://github.com/travis-ci/travis-ci/issues/9430). Doesn't appear to affect me but still good to know.
 
 ## References
 - [S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
