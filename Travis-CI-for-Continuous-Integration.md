@@ -5,7 +5,7 @@ What I learned about Travis:
 - **language** should be set to `minimal`, if it's only HTML, JavaScript and CSS. Otherwise, defaults to Ruby and tries to look for Ruby gems, which results in an error.
 - set **install** to `true` if there are no dependencies
 - set **script** to `true` if there are no tests being run
-- Refer to environment variables that you setup in your Repository Settings in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`, to avoid exposing your keys when pushing code up to a *public* Git repo.
+- Refer to environment variables that you setup in your Repository Settings in Travis: `$AWS_ACCESS_KEY_ID`, `$AWS_SECRET_ACCESS_KEY`.
 - run this code in terminal to check on validity of file before pushing up: `travis lint .travis.yml`
 - ask Travis CI support as they really do want to help you and greatly reduce your banging head against the wall routine
 
@@ -28,6 +28,16 @@ install: true
 script: true
 ```
 
+I've tried to be very careful about trying not to push up API keys to GitHub and it's still a learning process in trying to find the best solution for hiding secret keys and still have your code work. So in the attempt to protect my keys, I used **Environment Variables** to store and access the keys. In this case, it's stored securely (I hope) in my Repository Settings in Travis CI so that I can avoid this [here](http://vertis.io/2013/12/16/unauthorised-litecoin-mining.html) and [this](https://www.theregister.co.uk/2015/01/06/dev_blunder_shows_github_crawling_with_keyslurping_bots/). Apparently, there are some [major corporations that still don't know better](https://qz.com/674520/companies-are-sharing-their-secret-access-codes-on-github-and-they-may-not-even-know-it/).
+
+If you're interested in how crawling bots work, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
+
+---
+
+[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/) for accidental git commits, after the fact. 
+
 ## References
+[AWS User Guide - Best practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 [S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
 [TravisCI - Environment Variables](https://docs.travis-ci.com/user/environment-variables/)
+[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/) for accidental git commits, after the fact. 
