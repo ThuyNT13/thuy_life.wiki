@@ -32,12 +32,9 @@ I've tried to be very careful about trying not to push up API keys to GitHub and
 
 If you're interested in how crawling bots work, here's a GitHub repo that can be used to [sniff out secret keys](https://github.com/dxa4481/truffleHog). 
 
----
-
-[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/) for accidental git commits, after the fact. 
-
 ## References
-[AWS User Guide - Best practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-[S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
-[TravisCI - Environment Variables](https://docs.travis-ci.com/user/environment-variables/)
-[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/) for accidental git commits, after the fact. 
+- [S3 deployment with Travis](https://renzo.lucioni.xyz/s3-deployment-with-travis/)
+- [AWS User Guide - Best practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+- [Travis CI - Best Practices in Securing Your Data](https://docs.travis-ci.com/user/best-practices-security/)
+- [Travis CI - Environment Variables](https://docs.travis-ci.com/user/environment-variables/)
+- [Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/) for fixing accidental git commits, after the fact. 
